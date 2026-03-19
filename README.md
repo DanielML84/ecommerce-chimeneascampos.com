@@ -2,6 +2,8 @@
 
 Este proyecto consiste en el desarrollo, configuración y despliegue de una tienda online completa para una empresa especializada en sistemas de climatización. Se ha diseñado un catálogo B2B/B2C extenso, gestionando cientos de productos con múltiples atributos técnicos y variaciones.
 
+**🔗 Visitar el proyecto en vivo:** [chimeneascampos.es](https://chimeneascampos.es)
+
 ## 🛠️ Tecnologías y Herramientas
 * **Plataforma:** WordPress & WooCommerce
 * **Maquetación visual:** Elementor / Astra Theme
